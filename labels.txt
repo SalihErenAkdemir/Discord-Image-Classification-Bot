@@ -1,0 +1,2 @@
+0 sağlıklı yiyecek
+1 zararlı yiyecek
