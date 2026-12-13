@@ -1,2 +1,4 @@
 # Discord-Image-Classification-Bot
-Image classification with discord bot
+Discord botu ile görüntü sınıflandırma
+
+Bu discord botu Teachable Machine'den alınan model ile bot fotoğrafları ayırt edip kullanıcıya yüzdelik olarak verir.
