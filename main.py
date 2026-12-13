@@ -35,4 +35,4 @@ async def check(ctx):
     else:
         await ctx.send("Dosya eklenmedi!")
 
-bot.run("MTUyMzM5ODU4NTE4ODg3NjM1OQ.Gks3Lu.uD28HKGkSVTnxPSaVh3a_VJ91y_IxKKoEB7lJo")
+bot.run("Token")
